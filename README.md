@@ -1,7 +1,7 @@
 <div align="center">
 	<img src="https://github.com/148x/148x/blob/main/ayor_banner_large.png?raw=true" />
 	<h4>"i dip my toe everywhere"</h4>
-	<h6>~ <i>sudo apt install opsec</i> ~</h6>
+	<h6><i>sudo apt install opsec</i> </h6>
 </div>
 
 <hr />
@@ -10,7 +10,7 @@ Hey! I'm <a href="https://github.com/148x">ayor</a>. fucking around w/low-level 
 
 <br />
 
-### <img align="right" src="https://i.ytimg.com/vi/_h038UvLsFg/maxresdefault.jpg" width="480" height="360" />
+### <img align="right" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0hEdpBoN3MasZwVXlYTXtrG7P43tkzaakVDLRMw2Lw&s=10" width="480" height="360" />
 ```rust
 #![no_std]
 #![allow(dead_code, unused_unsafe)]
