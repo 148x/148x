@@ -1,24 +1,28 @@
 <div align="center">
 	<img src="https://github.com/148x/148x/blob/main/ayor_banner_large.png?raw=true" width="100%" />
 	<br />
-	<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1000&color=A78BFA&center=true&vCenter=true&width=480&lines=low-level+%7C+reverse+engineering+%7C+open+source;linux+%7C+java+%7C+python+%7C+kotlin" alt="typing" />
+	<sub><i>"i dipped my toe everywhere"</i></sub>
 </div>
 
 <hr />
 
 Hey, I'm **[ayor](https://github.com/148x)**.
 
-I build and reverse-engineer random low-level stuff, clients, and open-source tools.
+Mostly messing around with low-level systems, reverse engineering, OS internals, cybersecurity, and whatever else catches my attention.
 
-### Pinned Projects
+### Projects
 | Project | About |
 | :--- | :--- |
-| [**vape421-linux**](https://github.com/148x/vape421-linux) | Vape v4 Linux port |
-| [**lunar-offline**](https://github.com/148x/lunar-offline) | lunar client cracked + all cosmetics |
+| [**vape421-linux**](https://github.com/148x/vape421-linux) | Linux tooling / port |
+| [**lunar-offline**](https://github.com/148x/lunar-offline) | Offline launcher / client utilities |
 
-### Stack & Tooling
+### Stack & Arsenal
+- **Languages & Backend:** `Rust` (`Tokio`), `Go`, `SQL`, `Java`, `Python`, `Kotlin`, `Bash`
+- **Reverse Engineering & Binary:** `Ghidra`, `JADX`, `LLVM`, `objdump`, `radare2`
+- **Systems & Security:** `OS Internals`, `Low-Level Dev`, `Cybersecurity`, `Linux`
+
 <p align="left">
-	<img src="https://skillicons.dev/icons?i=linux,java,python,kotlin,bash,git,github" />
+	<img src="https://skillicons.dev/icons?i=rust,go,postgres,sqlite,linux,java,python,kotlin,bash,git,github" />
 </p>
 
 <br />
