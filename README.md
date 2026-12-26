@@ -6,20 +6,27 @@
 
 <hr />
 
-Hey! I'm <a href="https://github.com/148x">ayor</a>. Mostly tinkering with low-level systems, reverse engineering, databases, and open-source tools across Rust (Tokio), Go, SQL, Java, Python, and Kotlin. Check out my pinned repositories below to see what I've been up to.
+Hey! I'm <a href="https://github.com/148x">ayor</a>. fucking around w/low-level systems, reverse engineering, llms, and open-source tools.
 
 <br />
 
 ### <img align="right" src="https://i.ytimg.com/vi/_h038UvLsFg/maxresdefault.jpg" width="480" height="360" />
-```js
-class Ayor extends Systems {
-	constructor() {
-		super(["rust/tokio", "go", "sql"]);
-		this.re = ["ghidra", "jadx", "llvm", "objdump", "radare2"];
-		this.commissions = false;
-	}
+#![no_std]
+#![allow(dead_code, unused_unsafe)]
 
-	greet() {
-		return "hello fellow code monkey";
-	}
+#[repr(C, packed)]
+struct Ayor {
+    commissions: bool,
+}
+
+impl Ayor {
+    const unsafe fn init() -> Self {
+        Self { commissions: false }
+    }
+
+    #[inline(always)]
+    unsafe fn greet(&self) -> ! {
+        let _ptr: *const u8 = core::mem::transmute(self);
+        panic!("segfaulting with style");
+    }
 }
