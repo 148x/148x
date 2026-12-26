@@ -2,8 +2,6 @@
 	<img src="https://github.com/148x/148x/blob/main/ayor_banner_large.png?raw=true" />
 	<h4>"i dip my toe everywhere"</h4>
 	<h6>~ <i>sudo apt install opsec</i> ~</h6>
-	<h6>~ <i>I really use arch btw</i> ~</h6>
-
 </div>
 
 <hr />
