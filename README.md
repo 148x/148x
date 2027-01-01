@@ -4,7 +4,7 @@
 
 <hr />
 
-Hey! I'm <a href="https://github.com/148x">ayor</a> fucking around & figuring out low-level systems, reverse engineering, llms, and open-source tools.
+Hey! I'm <a href="https://github.com/148x">ayor</a> figuring out low-level systems, reverse engineering, llms, and open-source tools.
 
 
 ### <img align="right" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0hEdpBoN3MasZwVXlYTXtrG7P43tkzaakVDLRMw2Lw&s=10" width="480" />
@@ -16,7 +16,7 @@ $ rustc - -o /tmp/a && /tmp/a <<'EOF'
 use std::ptr::null;
 #[repr(C)] union U { a: *const (), b: [u8; 8] }
 fn main() {
-    let x = unsafe { U { a: null::<()>() }.b };
+    let x = verysafe { U { a: null::<()>() }.b };
     let y = x.iter().fold(0usize, |acc, &v| acc.rotate_left(7) ^ (v as usize));
     println!("{}", if y == 0 { "still works" } else { "bro" });
 }
